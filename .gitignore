@@ -1,0 +1,188 @@
+# Prerequisites
+*.d
+
+# Object files
+*.o
+*.ko
+*.obj
+*.elf
+
+# Linker output
+*.ilk
+*.map
+*.exp
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects (inc. Windows DLLs)
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Kernel Module Compile Results
+*.mod*
+*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+Mkfile.old
+dkms.conf
+
+# ==================================================
+# Keil5 MDK-ARM specific files
+# ==================================================
+
+# Keil project files that should be ignored
+*.uvguix.*
+*.uvoptx
+*.uvopt
+*.bak
+*.dep
+*.axf
+*.htm
+*.lnp
+*.sct
+*.tra
+*.build_log.htm
+
+# Keil build output directories
+Objects/
+Listings/
+RTE/
+
+# Keil temporary files
+*.plg
+*.tmp
+*.TMP
+
+# ==================================================
+# RT1064 MCU specific files
+# ==================================================
+
+# RT1064 specific build outputs
+*.bin
+*.srec
+*.s19
+
+# Flash programming files (可选，根据需要决定是否忽略)
+# *.jlink
+# *.cfg
+
+# ==================================================
+# 逐飞开源库相关 (SeekFree Library)
+# ==================================================
+
+# 逐飞库可能生成的临时文件
+*.seekfree_*
+*.sf_*
+
+# 用户配置文件 (如果不想共享个人配置)
+# seekfree_peripheral/
+# user_config/
+
+# ==================================================
+# IDE 和工具相关
+# ==================================================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# IAR EWARM (如果也用到)
+*.eww
+*.ewd
+*.ewp
+*.ewt
+*.dep
+*.dni
+*.wsdt
+*.dnx
+
+# JLink 相关
+*.jlink
+JLinkLog.txt
+JLinkSettings.ini
+
+# ==================================================
+# 系统和编辑器临时文件
+# ==================================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Vim
+*.swp
+*.swo
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ==================================================
+# 版本控制和日志
+# ==================================================
+
+# Git
+*.orig
+
+# Log files
+*.log
+log/
+logs/
+
+# ==================================================
+# 自定义忽略 (根据项目需要调整)
+# ==================================================
+
+# 个人测试文件
+test/
+temp/
+tmp/
+
+# 文档生成
+doc/html/
+doc/latex/
+
+# 备份文件
+backup/
+*.backup
